@@ -11,11 +11,11 @@ public class DepositorService {
     private final DepositorRepository depositorRepository;
 
     // Karmaşık Görev: Müşteriyi Hesaba Bağla (Kural 7)
-    public void link(int customerId, int accountId) {
+    public void link(int CustomerId, int AccountId) {
         Depositor d = new Depositor();
-        d.setCustomerId(customerId);
-        d.setAccountId(accountId);
+        d.setCustomerId(CustomerId);
+        d.setAccountId(AccountId);
         depositorRepository.save(d);
-        System.out.println("LOG: Customer " + customerId + " linked to Account " + accountId); // Kural 9
+        System.out.println("LOG: Customer " + CustomerId + " linked to Account " + AccountId); // Kural 9
     }
 }
